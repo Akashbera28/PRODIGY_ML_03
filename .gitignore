@@ -1,0 +1,10 @@
+data/train/
+data/test/
+data/processed/
+__pycache__/
+*.joblib
+*.h5
+*.ipynb_checkpoints
+.env
+.venv/
+models/
